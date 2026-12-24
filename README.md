@@ -4,7 +4,7 @@
 ![Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
 ![MCP](https://img.shields.io/badge/MCP-mcd--mcp-D52B1E)
 
-**[在线演示](https://yingjun-zheng.github.io/mealhack/)** ·
+**[在线演示](https://vasha-zheng.github.io/mealhack/)** ·
 **[MCP 踩坑记录](MCP_INTEGRATION.md)** ·
 **[技术复盘](docs/article.md)** ·
 **[60 秒演示脚本](docs/recording-script.md)**
@@ -121,7 +121,7 @@
 - 蓝线是帕累托前沿，白圈是官方默认搭配，红点是拐点
 - 右侧直接给出「默认 vs 拐点」的逐项差额
 
-在线版：`https://yingjun-zheng.github.io/mealhack/`（需在仓库 Settings → Pages 把 Source 设为 `docs/`）
+在线版：`https://vasha-zheng.github.io/mealhack/`（需在仓库 Settings → Pages 把 Source 设为 `docs/`）
 
 ---
 
